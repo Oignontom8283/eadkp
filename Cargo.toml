@@ -14,12 +14,13 @@ keywords = ["numworks", "calculator", "embedded", "epsilon", "no-std"]
 categories = ["embedded", "no-std", "hardware-support"]
 autoexamples = false
 
-exclude = [
-    "epsilon_simulator/",
-    "build/",
-    "target/",
-    ".git/",
-    "docs/"
+include = [
+    "/src/**",
+    "/build.rs",
+    "/assets/**",
+    "/README.md",
+    "/README_EN.md",
+    "/LICENSE"
 ]
 
 [lib]
